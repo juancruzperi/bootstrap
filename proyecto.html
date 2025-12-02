@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Bruja de Abril</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="img/titulo-imagen-bruja.png" alt="Logo" width="300" class="d-inline-block align-text-center">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="informacion.html">Información</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="proyecto.html">Proyecto</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="py-5 bg-light text-center">
+            <div class="container">
+                <h1 class="display-5 fw-bold">Proceso de Desarrollo del Proyecto</h1>
+                <p class="lead mt-3">Así construimos la aventura gráfica, el minijuego y todo el contenido del sitio.
+                </p>
+            </div>
+        </header>
+
+        <section class="py-5">
+            <div class="container">
+                <h2 class="mb-4">Objetivo del Proyecto</h2>
+                <p>El objetivo de este trabajo fue diseñar y desarrollar una aventura gráfica interactiva basada en el
+                    cuento <em>"La bruja de abril"</em> de Ray Bradbury, junto a un minijuego complementario. Usamos
+                    p5.js para la programación, Bootstrap para el diseño web y un proceso de preproducción que incluyó
+                    bocetos, referencias visuales y planificación narrativa.
+                </p>
+            </div>
+        </section>
+
+        <section id="aventura-grafica" class="mb-5">
+            <div class="container">
+
+                <h3 class="text-center mb-4">Proceso – Aventura Gráfica</h3>
+
+                <div class="card shadow-sm p-4">
+
+                    <h4 class="mb-3">Desarrollo y Proceso</h4>
+                    <p> Para la aventura gráfica realizamos un armado progresivo basado en el diagrama de imágenes y la
+                        estructura narrativa del cuento. El proceso incluyó la organización de estados, implementación
+                        de interacciones y manejo de transiciones. A continuación se muestran algunas imágenes del
+                        proceso.
+                    </p>
+
+                    <div id="carouselAventura" class="carousel slide mt-3" data-bs-ride="carousel">
+
+                        <div class="carousel-inner">
+
+                            <div class="carousel-item active">
+                                <img src="img/codigo1-aventura.png" class="d-block w-100 img-fluid rounded"
+                                    alt="Proceso 1">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="img/codigo2-aventura.png" class="d-block w-100 img-fluid rounded"
+                                    alt="Proceso 2">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="img/codigo3-aventura.png" class="d-block w-100 img-fluid rounded"
+                                    alt="Proceso 3">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="img/diagrama con imagenes.png" class="d-block w-100 img-fluid rounded"
+                                    alt="Proceso 4">
+                            </div>
+
+                        </div>
+
+                        <!-- Controles -->
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselAventura"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselAventura"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="juego" class="mb-5">
+            <div class="container">
+
+                <h3 class="text-center mb-4">Proceso – Juego</h3>
+
+                <div class="card shadow-sm p-4">
+
+                    <h4 class="mb-3">Desarrollo y Mecánicas</h4>
+                    <p> El juego fue desarrollado utilizando p5.js, implementando colisiones, movimiento del personaje,
+                        lanzamiento de hechizos por parte de Cecy, detección de daño y la lógica de victoria o derrota.
+                        Además se diseñaron los elementos visuales y se realizaron pruebas para ajustar la jugabilidad.
+                    </p>
+
+                    <div id="carouselJuego" class="carousel slide mt-3" data-bs-ride="carousel">
+
+                        <div class="carousel-inner">
+
+                            <div class="carousel-item active">
+                                <img src="img/codigo1-juego.png" class="d-block w-100 img-fluid rounded"
+                                    alt="Proceso Juego 1">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="img/codigo2-juego.png" class="d-block w-100 img-fluid rounded"
+                                    alt="Proceso Juego 2">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="img/codigo3-juego.png" class="d-block w-100 img-fluid rounded"
+                                    alt="Proceso Juego 3">
+                            </div>
+
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselJuego"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselJuego"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <div class="container my-5">
+            <h2 class="text-center mb-4">Desarrolladores</h2>
+
+            <div class="row justify-content-center g-4">
+
+                <!-- Card 1 -->
+                <div class="col-md-4 col-sm-12 d-flex justify-content-center">
+                    <div class="card text-center dev-card shadow-sm">
+                        <img src="img/hanna.png" class="dev-img" alt="Desarrollador 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Hanna Mendoza</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-4 col-sm-12 d-flex justify-content-center">
+                    <div class="card text-center dev-card shadow-sm">
+                        <img src="img/juanchi.png" class="dev-img" alt="Desarrollador 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Juan Cruz Peri</h5>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-3 mt-5">
+        <p class="mb-1">Página web basada en "La Bruja de Abril"</p>
+        <small>Desarrollado por Juan Cruz Peri y Hanna Mendoza</small>
+    </footer>
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
